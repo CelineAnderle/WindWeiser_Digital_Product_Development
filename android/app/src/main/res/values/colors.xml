@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hintergrund des nativen Launch-/Splashscreens (Marken-Grün), passend
+         zum grünen Flutter-Splashscreen. -->
+    <color name="splash_background">#3D6B4F</color>
+</resources>

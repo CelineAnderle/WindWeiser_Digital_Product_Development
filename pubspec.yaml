@@ -1,0 +1,66 @@
+name: wind_weiser
+description: "App to increase acceptance of windparks."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State-Management
+  flutter_riverpod: ^2.6.1
+  # Routing (StatefulShellRoute für die persistente Navi-Leiste)
+  go_router: ^14.6.2
+  # SVG-Assets aus Figma
+  flutter_svg: ^2.0.16
+  # HTTP-Client für das (Mock-)Backend
+  dio: ^5.7.0
+  # Standortfreigabe + GPS-Abfrage auf Mobilgeräten
+  geolocator: ^14.0.2
+  # Lokale Persistenz für gespeicherte Parks und Verlauf
+  shared_preferences: ^2.5.3
+  # Öffnet externe Links (z.B. Quellen-PDFs) im Browser
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  # Generiert die App-Icons für Android/iOS/Web aus einem Quellbild.
+  flutter_launcher_icons: ^0.14.1
+
+# App-Icon-Konfiguration (Quelle: Figma App-Logo, Node 397:35).
+# Rundes Icon (grüner Kreis) für iOS/Web; adaptives Android-Icon
+# (grüner Verlauf + freigestelltes Windrad) → sauberer Kreis auf dem Launcher.
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon_circle.png"
+  android: true
+  adaptive_icon_background: "assets/icon/ic_bg.png"
+  adaptive_icon_foreground: "assets/icon/ic_fg.png"
+  adaptive_icon_foreground_inset: 0
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon_circle.png"
+    background_color: "#f5f0e8"
+    theme_color: "#3d6b4f"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf

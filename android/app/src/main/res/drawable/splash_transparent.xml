@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Transparenter Platzhalter, damit der native Android-12-Splash KEIN
+     App-Icon (grüner Kreis) zeigt – nur den grünen Hintergrund. Den Inhalt
+     (Windrad + „WindWeiser") liefert der Flutter-Splashscreen. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/transparent" />
+</layer-list>
